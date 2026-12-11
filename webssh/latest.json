@@ -1,7 +1,7 @@
 {
   "stable": {
-    "version": "0.7.1",
-    "released": "2026-11-17",
+    "version": "0.7.2",
+    "released": "2026-12-11",
     "url": "https://hub.docker.com/repository/docker/danaildr/webssh/general",
     "security": false
   }
