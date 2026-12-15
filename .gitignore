@@ -1,0 +1,33 @@
+code.sh
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# Logs and runtime data
+*.log
+logs/
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+*.local
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build output and caches
+dist/
+build/
+coverage/
+.cache/
+*.tmp
